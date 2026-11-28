@@ -34,7 +34,7 @@ export const privacyEn: LegalDocument = {
             "**Providers a workspace connects.** A workspace may connect its own keys or accounts with other providers, for example Anthropic, which makes Claude, OpenAI, Google or DeepSeek. Those providers receive that workspace's content under the workspace's own agreement with them.",
           ],
         },
-        "Each provider processes this content under its own terms. We send it only so agents can answer and do their work. We do not sell it, and we do not use it to train AI models. Section 6 explains what agents send in each case, and Section 10 lists every company that processes data for us.",
+        "Each provider processes this content under its own terms. We send it only so agents can answer and do their work. We do not sell it, and we do not use it to train AI models. Section 6 explains what agents send in each case, and Section 11 lists every company that processes data for us.",
       ],
     },
     {
@@ -73,7 +73,7 @@ export const privacyEn: LegalDocument = {
       id: "agents",
       heading: "6. How agents process Workspace Content",
       blocks: [
-        "Agents are AI models that read and act inside the workspace. Workspace Content leaves our servers in the following cases. Section 10 lists the companies that process it for us.",
+        "Agents are AI models that read and act inside the workspace. Workspace Content leaves our servers in the following cases. Section 11 lists the companies that process it for us.",
         {
           list: [
             "**Answering.** When an agent works, it sends the context it needs (the workspace's context, the agent's instructions, the conversation, relevant memory, files and the results of its tools) to the model provider chosen for that agent. On the platform's own models, that provider is OpenAI. With a key or an account the workspace connected, the call is made under the workspace's own account and agreement with that provider. Some providers pass the call on to the company that makes or hosts the model, which then also processes it under that provider's terms. With an AI plan, such as Claude or ChatGPT, connected to an agent, the agent works under the account of the person who connected the plan and under the provider's terms.",
@@ -104,7 +104,7 @@ export const privacyEn: LegalDocument = {
             "**When the law requires it.**",
           ],
         },
-        "At your request and to fix a fault we act on the workspace's instructions. For trust and safety we rely on our legitimate interest in keeping the Service and other people safe (LGPD Article 7, IX, and, where it applies, GDPR Article 6(1)(f)) and, where the law requires it, on that legal obligation. You may object as Sections 12 and 13 describe.",
+        "At your request and to fix a fault we act on the workspace's instructions. For trust and safety we rely on our legitimate interest in keeping the Service and other people safe (LGPD Article 7, IX, and, where it applies, GDPR Article 6(1)(f)) and, where the law requires it, on that legal obligation. You may object as Sections 13 and 14 describe.",
         "Our team reads with tools that give one item at a time. Each read made with those tools is made for one of these reasons and is recorded before it happens: who read, which item, when and why. A read of what your workspace wrote, made with those tools at your request or to fix a fault, also appears in your workspace's audit log: the item, which of these reasons it was, and, for a request, whose (for a direct message, only that a read happened and at whose request). A read made with them for trust and safety is noted there when the investigation ends, and seven days after the read at the latest, unless the law forbids us to say so.",
         "The people who operate our infrastructure can reach the servers and databases that store Workspace Content. They use that access only to keep the Service running, such as restoring backups, or to meet a legal obligation. None of these paths is used to build profiles, advertising or training data.",
       ],
@@ -126,15 +126,30 @@ export const privacyEn: LegalDocument = {
       ],
     },
     {
+      id: "delete-account",
+      heading: "9. How to delete your account",
+      blocks: [
+        "You can delete your xquads account at any time, without contacting anyone:",
+        {
+          list: [
+            "**In the phone app:** on the Chats tab, tap the logo at the top left, then Edit and Delete account.",
+            "**On the web:** sign in at https://agents.xquads.com, open Settings › Your account and choose Delete account.",
+            "**By email:** if you can't sign in, write to support@xquads.com from your account's address and ask us to delete it. We answer within 15 days.",
+          ],
+        },
+        "To confirm, we email you a code. The account leaves every device at once and is deleted 7 days later, as Section 8 describes.",
+      ],
+    },
+    {
       id: "security",
-      heading: "9. Security",
+      heading: "10. Security",
       blocks: [
         "Data is encrypted in transit (TLS). Model provider keys, connector tokens and database credentials are encrypted with per-workspace envelope encryption and are never sent back to the browser or the apps. Access to production systems is restricted to the people who operate the Service. If we learn of a security incident that may cause relevant risk or harm to people, we will notify the affected workspaces and the ANPD, as the LGPD requires.",
       ],
     },
     {
       id: "transfers",
-      heading: "10. Where data is processed and who processes it",
+      heading: "11. Where data is processed and who processes it",
       blocks: [
         "The Service runs on a virtual server we rent from Hostinger. Uploaded files and database backups are stored with Cloudflare (R2). The computers where a workspace's agents work run on servers we manage in Brazil. Transactional email goes out through our own mail server.",
         "**Companies that process data for us:**",
@@ -154,14 +169,14 @@ export const privacyEn: LegalDocument = {
     },
     {
       id: "apps",
-      heading: "11. Phone and Mac apps",
+      heading: "12. Phone and Mac apps",
       blocks: [
         "The phone app sends notifications through Apple (APNs) and Google (Firebase Cloud Messaging). A notification may show the name of who wrote and the beginning of the message, and you choose which notifications you get. The Mac app and connected computers keep their sign-in on the device. Deleting your account (also available in the apps) signs every device out.",
       ],
     },
     {
       id: "lgpd",
-      heading: "12. Your rights under the LGPD",
+      heading: "13. Your rights under the LGPD",
       blocks: [
         "The Brazilian General Data Protection Law (Lei Geral de Proteção de Dados, LGPD, Law 13.709/2018) gives you these rights: confirmation that we process your data, access, correction, anonymization, blocking or deletion of unnecessary or excessive data, portability, information about who we share data with, information about refusing consent and what follows from it, and withdrawal of consent. You may also object to processing and petition the Brazilian data protection authority (Autoridade Nacional de Proteção de Dados, ANPD).",
         "For account data, write to support@xquads.com. You can also correct your profile and delete your account yourself in the app. For personal data in Workspace Content, contact the owners or admins of the workspace, which controls it. We will refer requests we receive to that workspace and help it answer them as its processor.",
@@ -170,42 +185,42 @@ export const privacyEn: LegalDocument = {
     },
     {
       id: "gdpr",
-      heading: "13. If you are in the EEA or the UK",
+      heading: "14. If you are in the EEA or the UK",
       blocks: [
-        "If the GDPR or the UK GDPR applies to you, you may request access, rectification, erasure, restriction and portability, object to processing, and lodge a complaint with your supervisory authority. Write to support@xquads.com. Requests about Workspace Content go to the workspace, as Section 12 describes.",
+        "If the GDPR or the UK GDPR applies to you, you may request access, rectification, erasure, restriction and portability, object to processing, and lodge a complaint with your supervisory authority. Write to support@xquads.com. Requests about Workspace Content go to the workspace, as Section 13 describes.",
       ],
     },
     {
       id: "dpa",
-      heading: "14. Data Processing Addendum",
+      heading: "15. Data Processing Addendum",
       blocks: [
         "A workspace may request a Data Processing Addendum (DPA) covering our processing of Workspace Content. Write to support@xquads.com.",
       ],
     },
     {
       id: "cookies",
-      heading: "15. Cookies and local storage",
+      heading: "16. Cookies and local storage",
       blocks: [
         "The Service uses only the cookies and local storage needed to keep you signed in, protect forms, and remember preferences such as theme and language. We do not use analytics, advertising or cross-site tracking cookies.",
       ],
     },
     {
       id: "children",
-      heading: "16. Children",
+      heading: "17. Children",
       blocks: [
         "The Service is a work tool for adults. It is not directed to anyone under 18, and we do not knowingly collect their personal data. If you believe a minor has given us personal data, write to support@xquads.com and we will delete it.",
       ],
     },
     {
       id: "changes",
-      heading: "17. Changes to this policy",
+      heading: "18. Changes to this policy",
       blocks: [
         "We may update this policy. Material changes will be announced by email or in the app before they take effect. The current version always lives at this page. This policy is written in Portuguese. If the English version differs, the Portuguese version prevails.",
       ],
     },
     {
       id: "contact",
-      heading: "18. Contact",
+      heading: "19. Contact",
       blocks: [
         "Carvalho-Karsten Tecnologia Ltda (DockPlus AI), CNPJ 40.402.200/0001-95, Rua Leoberto Leal, 243, Sala 02, Escritório 22, Centro, São João Batista/SC, Brazil. For privacy and data protection requests, help with the Service or anything else, write to support@xquads.com. Our data protection officer (encarregado), Gustavo Henrique Karsten, reads the same address. Public site: https://xquads.com.",
       ],
