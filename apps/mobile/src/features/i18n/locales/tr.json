@@ -3266,5 +3266,20 @@
     "choice": "Ajanları kullanmak için Kabul et'e dokunun. Bunun yerine oturumu kapatabilirsiniz, o zaman hiçbir şey gönderilmez.",
     "privacy": "Gizlilik Politikasını okuyun",
     "agree": "Kabul et ve devam et"
+  },
+  "report": {
+    "menu": "Bildir",
+    "title": "Mesajı bildir",
+    "why": "Sorun nedir?",
+    "offensive": "Saldırgan veya kötü niyetli",
+    "misleading": "Yanlış veya yanıltıcı",
+    "harmful": "Tehlikeli veya yasa dışı",
+    "other": "Başka bir şey",
+    "details": "Ayrıntılar (isteğe bağlı)",
+    "placeholder": "Ne olduğunu anlat",
+    "note": "Bildirimin, mesajın metni ve yazanıyla birlikte xquads ekibine gider.",
+    "send": "Gönder",
+    "sent": "Bildirim gönderildi. Teşekkürler.",
+    "gone": "Bu mesaj artık mevcut değil."
   }
 }

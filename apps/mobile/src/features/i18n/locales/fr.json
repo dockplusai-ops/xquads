@@ -3390,5 +3390,20 @@
     "choice": "Touchez Accepter pour utiliser les agents. Vous pouvez aussi vous déconnecter, et rien n'est envoyé.",
     "privacy": "Lire la Politique de confidentialité",
     "agree": "Accepter et continuer"
+  },
+  "report": {
+    "menu": "Signaler",
+    "title": "Signaler le message",
+    "why": "Quel est le problème ?",
+    "offensive": "Offensant ou abusif",
+    "misleading": "Faux ou trompeur",
+    "harmful": "Dangereux ou illégal",
+    "other": "Autre chose",
+    "details": "Détails (facultatif)",
+    "placeholder": "Dites-nous ce qui s'est passé",
+    "note": "Votre signalement est envoyé à l'équipe xquads avec le texte du message et son auteur.",
+    "send": "Envoyer",
+    "sent": "Signalement envoyé. Merci.",
+    "gone": "Ce message n'est plus disponible."
   }
 }

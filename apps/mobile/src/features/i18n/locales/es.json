@@ -3390,5 +3390,20 @@
     "choice": "Toca Aceptar para usar los agentes. También puedes cerrar sesión, y no se envía nada.",
     "privacy": "Leer la Política de privacidad",
     "agree": "Aceptar y continuar"
+  },
+  "report": {
+    "menu": "Denunciar",
+    "title": "Denunciar mensaje",
+    "why": "¿Qué tiene de malo?",
+    "offensive": "Ofensivo o abusivo",
+    "misleading": "Falso o engañoso",
+    "harmful": "Peligroso o ilegal",
+    "other": "Otro motivo",
+    "details": "Detalles (opcional)",
+    "placeholder": "Cuéntanos qué pasó",
+    "note": "La denuncia llega al equipo de xquads con el texto del mensaje y quién lo escribió.",
+    "send": "Enviar",
+    "sent": "Denuncia enviada. Gracias.",
+    "gone": "Este mensaje ya no está disponible."
   }
 }

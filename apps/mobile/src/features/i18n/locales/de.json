@@ -3266,5 +3266,20 @@
     "choice": "Tippen Sie auf Zustimmen, um die Agenten zu nutzen. Sie können sich stattdessen abmelden, dann wird nichts gesendet.",
     "privacy": "Datenschutzerklärung lesen",
     "agree": "Zustimmen und weiter"
+  },
+  "report": {
+    "menu": "Melden",
+    "title": "Nachricht melden",
+    "why": "Was stimmt damit nicht?",
+    "offensive": "Beleidigend oder missbräuchlich",
+    "misleading": "Falsch oder irreführend",
+    "harmful": "Gefährlich oder illegal",
+    "other": "Etwas anderes",
+    "details": "Einzelheiten (optional)",
+    "placeholder": "Erzähl uns, was passiert ist",
+    "note": "Deine Meldung geht mit dem Text der Nachricht und ihrem Absender an das xquads-Team.",
+    "send": "Senden",
+    "sent": "Meldung gesendet. Danke.",
+    "gone": "Diese Nachricht ist nicht mehr verfügbar."
   }
 }

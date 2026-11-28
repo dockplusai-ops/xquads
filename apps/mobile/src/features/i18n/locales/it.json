@@ -3390,5 +3390,20 @@
     "choice": "Tocca Accetta per usare gli agenti. Puoi anche uscire, e non viene inviato nulla.",
     "privacy": "Leggi l'Informativa sulla privacy",
     "agree": "Accetta e continua"
+  },
+  "report": {
+    "menu": "Segnala",
+    "title": "Segnala messaggio",
+    "why": "Qual è il problema?",
+    "offensive": "Offensivo o abusivo",
+    "misleading": "Falso o fuorviante",
+    "harmful": "Pericoloso o illegale",
+    "other": "Altro",
+    "details": "Dettagli (facoltativo)",
+    "placeholder": "Raccontaci cosa è successo",
+    "note": "La segnalazione arriva al team di xquads con il testo del messaggio e chi l'ha scritto.",
+    "send": "Invia",
+    "sent": "Segnalazione inviata. Grazie.",
+    "gone": "Questo messaggio non è più disponibile."
   }
 }

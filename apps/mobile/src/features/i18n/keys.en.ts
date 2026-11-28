@@ -3527,6 +3527,22 @@ export const featureKeysEn = {
     privacy: "Read the Privacy Policy",
     agree: "Agree and continue",
   },
+  /** Reporting a message (Google Play's AI-generated content policy: an in-app report of offensive output). */
+  report: {
+    menu: "Report",
+    title: "Report message",
+    why: "What is wrong with it?",
+    offensive: "Offensive or abusive",
+    misleading: "False or misleading",
+    harmful: "Dangerous or illegal",
+    other: "Something else",
+    details: "Details (optional)",
+    placeholder: "Tell us what happened",
+    note: "Your report goes to the xquads team with the message's text and who wrote it.",
+    send: "Send",
+    sent: "Report sent. Thank you.",
+    gone: "This message is no longer available.",
+  },
 };
 
 /** Every language of these strings has this shape (English is the source). */

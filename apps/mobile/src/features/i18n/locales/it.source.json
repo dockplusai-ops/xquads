@@ -7935,5 +7935,44 @@
   },
   "aiConsent.agree": {
     "value": "Agree and continue"
+  },
+  "report.menu": {
+    "value": "Report"
+  },
+  "report.title": {
+    "value": "Report message"
+  },
+  "report.why": {
+    "value": "What is wrong with it?"
+  },
+  "report.offensive": {
+    "value": "Offensive or abusive"
+  },
+  "report.misleading": {
+    "value": "False or misleading"
+  },
+  "report.harmful": {
+    "value": "Dangerous or illegal"
+  },
+  "report.other": {
+    "value": "Something else"
+  },
+  "report.details": {
+    "value": "Details (optional)"
+  },
+  "report.placeholder": {
+    "value": "Tell us what happened"
+  },
+  "report.note": {
+    "value": "Your report goes to the xquads team with the message's text and who wrote it."
+  },
+  "report.send": {
+    "value": "Send"
+  },
+  "report.sent": {
+    "value": "Report sent. Thank you."
+  },
+  "report.gone": {
+    "value": "This message is no longer available."
   }
 }

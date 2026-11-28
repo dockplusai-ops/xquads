@@ -3266,5 +3266,20 @@
     "choice": "Tik op Akkoord om de agents te gebruiken. Je kunt ook uitloggen, dan wordt er niets verstuurd.",
     "privacy": "Privacybeleid lezen",
     "agree": "Akkoord en doorgaan"
+  },
+  "report": {
+    "menu": "Melden",
+    "title": "Bericht melden",
+    "why": "Wat is er mis mee?",
+    "offensive": "Beledigend of kwetsend",
+    "misleading": "Onjuist of misleidend",
+    "harmful": "Gevaarlijk of illegaal",
+    "other": "Iets anders",
+    "details": "Details (optioneel)",
+    "placeholder": "Vertel ons wat er gebeurde",
+    "note": "Je melding gaat naar het xquads-team, met de tekst van het bericht en wie het schreef.",
+    "send": "Versturen",
+    "sent": "Melding verstuurd. Bedankt.",
+    "gone": "Dit bericht is niet meer beschikbaar."
   }
 }

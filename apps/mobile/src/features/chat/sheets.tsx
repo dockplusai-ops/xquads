@@ -55,6 +55,7 @@ import { useSheet } from "../shared/SheetHost";
 import { useWallpaperName } from "./ChatWallpaper";
 import { QUICK_REACTIONS, reactionName, reactionPills } from "./logic";
 import type { MenuSymbol } from "./MessageMenu";
+import { setReportDraft } from "./ReportScreen";
 import { useRowDirectory, useRowMeId } from "./row-data";
 import { wallpaperHrefs } from "./wallpaper-logic";
 
@@ -306,6 +307,26 @@ export function messageActionsOf(context: MessageActionsContext, close: () => vo
         ]
       : []),
   ];
+  // Someone else's message can be reported (Google Play's AI-generated content policy): its own screen, last.
+  const reportable = !m.local && !m.meta?.deleted && !(m.author.type === "person" && m.author.id === meId);
+  if (reportable)
+    rest.push({
+      key: "report",
+      icon: "flag" as const,
+      symbol: "flag" as const,
+      label: t("mobile.report.menu"),
+      onPress: () => {
+        close();
+        setReportDraft({
+          messageId: m.id,
+          channelId: m.channelId,
+          author: m.author.type === "person" || m.author.type === "agent" ? dir.nameOf(m.author) : "",
+          authorType: m.author.type === "agent" ? "agent" : m.author.type === "person" ? "person" : "system",
+          text: listedText(m.body, m.meta),
+        });
+        router.push("/report");
+      },
+    });
   // My own words (ADR 0221): edit them (a message with words) or delete the message.
   const mineNow = m.author.type === "person" && m.author.id === meId && !m.local && !m.meta?.deleted;
   const own: MessageAction[] = mineNow

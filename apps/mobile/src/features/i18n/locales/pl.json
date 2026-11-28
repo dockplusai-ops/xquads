@@ -3540,5 +3540,20 @@
     "choice": "Stuknij Zgadzam się, aby korzystać z agentów. Możesz też się wylogować i nic nie zostanie wysłane.",
     "privacy": "Przeczytaj Politykę prywatności",
     "agree": "Zgadzam się i dalej"
+  },
+  "report": {
+    "menu": "Zgłoś",
+    "title": "Zgłoś wiadomość",
+    "why": "Co jest nie tak?",
+    "offensive": "Obraźliwa lub agresywna",
+    "misleading": "Fałszywa lub wprowadzająca w błąd",
+    "harmful": "Niebezpieczna lub nielegalna",
+    "other": "Coś innego",
+    "details": "Szczegóły (opcjonalnie)",
+    "placeholder": "Opisz, co się stało",
+    "note": "Zgłoszenie trafia do zespołu xquads razem z treścią wiadomości i jej autorem.",
+    "send": "Wyślij",
+    "sent": "Zgłoszenie wysłane. Dziękujemy.",
+    "gone": "Ta wiadomość nie jest już dostępna."
   }
 }

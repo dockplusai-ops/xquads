@@ -3129,5 +3129,20 @@
     "choice": "Ketuk Setuju untuk memakai agen. Anda juga bisa keluar, dan tidak ada yang dikirim.",
     "privacy": "Baca Kebijakan Privasi",
     "agree": "Setuju dan lanjutkan"
+  },
+  "report": {
+    "menu": "Laporkan",
+    "title": "Laporkan pesan",
+    "why": "Apa masalahnya?",
+    "offensive": "Menyinggung atau kasar",
+    "misleading": "Salah atau menyesatkan",
+    "harmful": "Berbahaya atau ilegal",
+    "other": "Lainnya",
+    "details": "Detail (opsional)",
+    "placeholder": "Ceritakan apa yang terjadi",
+    "note": "Laporanmu dikirim ke tim xquads beserta teks pesan dan penulisnya.",
+    "send": "Kirim",
+    "sent": "Laporan terkirim. Terima kasih.",
+    "gone": "Pesan ini sudah tidak tersedia."
   }
 }
